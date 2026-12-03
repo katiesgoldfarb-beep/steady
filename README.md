@@ -1,5 +1,7 @@
 # Steady — a calm co-pilot for trading and auction decisions
 
+**Live demo:** https://katiesgoldfarb-beep.github.io/steady/
+
 Under pressure, people panic-sell, chase hype and overbid. Steady makes you check the numbers
 before you act, and tells you what to do.
 
